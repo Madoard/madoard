@@ -2,7 +2,6 @@
 <img src="capa.svg" width="100%" alt="Capa do perfil de Eduarda Gonçalves" />
 <p>───────────────────────── ✦ ─────────────────────────</p>
 <a href="https://madoard.github.io/portfolio/">
-<img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=26&duration=3000&pause=900&color=B79CFF&center=true&vCenter=true&width=760&lines=Estou+aprendendo+a+transformar+ideias+em+sistemas+que+funcionam.;Estudante+de+Sistemas+de+Informação;Entusiasta+de+Dados+%26+Engenharia+de+Software" alt="Texto animado com a apresentação" />
 </a>
 <p>
 <img src="https://img.shields.io/badge/Graduação-Sistemas de Informação-261F35?style=for-the-badge&logoColor=B79CFF&labelColor=120F18" alt="Graduação em Sistemas de Informação" />
