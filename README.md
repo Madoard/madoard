@@ -4,7 +4,7 @@
   <p>───────────────────────── ✦ ─────────────────────────</p>
 
   <a href="https://madoard.github.io/portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=26&duration=3000&pause=900&color=B79CFF&center=true&vCenter=true&width=760&lines=Estou+aprendendo+a+transformar+ideias+em+sistemas+que+funcionam.;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Entusiasta+de+Dados+%26+Engenharia+de+Software" alt="Texto animado com a apresentação" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=26&duration=3000&pause=900&color=B79CFF&center=true&vCenter=true&width=760&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Entusiasta+de+Dados+%26+Engenharia+de+Software" alt="Texto animado com a apresentação" />
   </a>
 
   <p>
