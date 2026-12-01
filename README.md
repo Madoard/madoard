@@ -4,7 +4,7 @@
   <p>───────────────────────── ✦ ─────────────────────────</p>
 
   <a href="https://madoard.github.io/portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=26&duration=3000&pause=900&color=B79CFF&center=true&vCenter=true&width=760&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Entusiasta+de+Dados+%26+Engenharia+de+Software" alt="Texto animado com a apresentação" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=26&duration=3000&pause=900&color=B79CFF&center=true&vCenter=true&width=760&lines=Estou+aprendendo+a+transformar+ideias+em+sistemas+que+funcionam.;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Entusiasta+de+Dados+%26+Engenharia+de+Software" alt="Texto animado com a apresentação" />
   </a>
 
   <p>
@@ -71,8 +71,10 @@ Aprendendo na prática: dados, automação e sistemas bem modelados.
 <p align="center">˚₊‧꒰ა Estatísticas do GitHub ໒꒱‧₊˚</p>
 
 <div align="center">
-  <img height="170" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=Madoard&show_icons=true&hide_border=true&bg_color=120F18&title_color=B79CFF&text_color=D8D0E6&icon_color=B79CFF&ring_color=B79CFF" />
-  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madoard&layout=compact&hide_border=true&bg_color=120F18&title_color=B79CFF&text_color=D8D0E6" />
+  <p>
+    <a href="https://github.com/Madoard?tab=followers"><img src="https://img.shields.io/github/followers/Madoard?style=for-the-badge&logo=github&label=Seguidores&color=261F35&labelColor=120F18&logoColor=B79CFF" alt="Seguidores no GitHub" /></a>
+    <a href="https://github.com/Madoard?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-Ver%20todos-261F35?style=for-the-badge&logo=github&logoColor=B79CFF&labelColor=120F18" alt="Repositórios no GitHub" /></a>
+  </p>
 </div>
 
 <p align="center">─────────────────────── · ───────────────────────</p>
