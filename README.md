@@ -9,11 +9,13 @@
 </p>
 </div>
 <p align="center">˚₊‧꒰ა Sobre Mim ໒꒱‧₊˚</p>
-Aprendendo na prática: dados, automação e sistemas bem modelados.
-Jornada acadêmica e tech: cursando bacharelado em Sistemas de Informação, com base sólida em arquitetura de software, bancos de dados relacionais e programação orientada a objetos.
-Desenvolvimento na prática: projetos pessoais e acadêmicos em Python, Java, SQL e Luau, com documentação e modelagem de requisitos.
-Dados e ecossistema corporativo: pipelines de Engenharia de Dados (ETL/ELT com SQLite e MySQL), automação com Python e fundamentos de SAP / ABAP.
-Além do código: pintura a óleo e giz pastel, psicologia, filosofia e sessões de estudo.
+> *Aprendendo na prática: dados, automação e sistemas bem modelados.*
+
+- **Jornada Acadêmica & Tech:** Cursando bacharelado em **Sistemas de Informação**, construindo uma base sólida em arquitetura de software, bancos de dados relacionais e sistemas orientados a objetos.
+- **Desenvolvimento na Prática:** projetos pessoais e acadêmicos em Python, Java, SQL e Luau, com documentação e modelagem de requisitos.
+- **Dados & Ecossistema Corporativo:** Explorando pipelines de **Engenharia de Dados** (`ETL/ELT`, SQLite/MySQL), automação com Python e fundamentos de **SAP / ABAP**.
+- **Além do Código:** Pintura a óleo e giz pastel, psicologia, filosofia e sessões de estudo.
+
 <p align="center">─────────────────────── · ───────────────────────</p>
 <p align="center">˚₊‧꒰ა Tech Stack & Ferramentas ໒꒱‧₊˚</p>
 <div align="center">
