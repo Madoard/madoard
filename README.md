@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=120F18&height=190&section=header&text=Maria%20Eduarda%20Gon%C3%A7alves%20Santos&fontSize=34&fontColor=EFEAF7&fontAlignY=44&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%E2%80%A2%20Dados%20e%20Automa%C3%A7%C3%A3o&descSize=16&descAlignY=64&descColor=B79CFF" width="100%" alt="Cabeçalho do perfil em tons de grafite e lilás" />
+  <img src="assets/capa.svg" width="100%" alt="Capa do perfil de Eduarda Gonçalves" />
 
   <p>───────────────────────── ✦ ─────────────────────────</p>
 
