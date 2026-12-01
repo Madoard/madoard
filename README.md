@@ -45,12 +45,6 @@
 | [**Controle de Acesso Inteligente**](https://github.com/madoard/uml-smart-access-control-system) | `UML` | Engenharia de requisitos, Diagramas de Casos de Uso e de Classes |
 
 </div>
-
-<p align="center">─────────────────────── · ───────────────────────</p>
-<p align="center">˚₊‧꒰ა Percurso ໒꒱‧₊˚</p>
-2021 — 2023 · Líder de Jovens (experiência voluntária): liderança e organização de equipe, cronogramas, divisão de tarefas e orçamento de eventos.
-Em curso · Bacharelado em Sistemas de Informação: Centro Universitário Internacional Uninter, previsão de conclusão em setembro de 2029.
-Continuo · Um passo de cada vez: prática com projetos, resolução de problemas e novas ferramentas na interseção entre dados e tecnologia.
 <p align="center">─────────────────────── · ───────────────────────</p>
 <p align="center">˚₊‧꒰ა Vamos Conversar ໒꒱‧₊˚</p>
 <div align="center">
