@@ -64,6 +64,4 @@ Continuo · Um passo de cada vez: prática com projetos, resolução de problema
 </p>
 </div>
 <br>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=261F35&height=110&section=header&text=Feito por Eduarda Gonçalves&fontSize=20&fontColor=B79CFF&fontAlignY=55" width="100%" alt="Rodapé do perfil" />
 </div>
