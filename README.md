@@ -1,172 +1,77 @@
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:7C3AED,100:C4B5FD&height=190&section=header&text=Eduarda%20Gon%C3%A7alves&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%7C%20Dados%20%7C%20Engenharia%20de%20Software&descAlignY=60&descSize=16" alt="Banner roxo com o nome Eduarda Gonçalves" />
+<div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=680&lines=Oi%2C+eu+sou+a+Eduarda!;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Aprendendo+e+construindo+com+dados+e+c%C3%B3digo" alt="Mensagens animadas de apresentação" /></a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,50:FFB7C5,100:E6E6FA&height=180&section=header&text=%20Eduarda%20Gon%C3%A7alves&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=%E2%9C%A6%EF%BD%A5%EF%BE%9F%3A%20%2ASistemas%20de%20Informa%C3%A7%C3%A3o%2A%20%3A%EF%BE%9F%EF%BD%A5%E2%9C%A6&descSize=14&descAlignY=58&animation=twinkling" width="100%" alt="Banner de Cabeçalho" />
+  <p>─────────────────────── ✦ ───────────────────────</p>
 
+  <p>
+    <a href="https://git.io/typing-svg">
+      <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&duration=3000&pause=1000&color=F48FB1&center=true&vCenter=true&width=650&lines=Oi%2C+eu+sou+Eduarda+Gon%C3%A7alves!;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Entusiasta+de+Dados+%26+Engenharia+de+Software" alt="Typing SVG" />
+    </a>
+  </p>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  <p>
+    <img src="https://img.shields.io/badge/Gradua%C3%A7%C3%A3o-Sistemas%20de%20Informa%C3%A7%C3%A3o-E6E6FA?style=for-the-badge&logoColor=555555" alt="Sistemas de Informação" />
+    <img src="https://img.shields.io/badge/Foco-Python%2C%20SQL%20%26%20Dados-FFD1DC?style=for-the-badge&logoColor=white" alt="Foco" />
 </div>
 
-✦ Sobre mim
+<br/>
 
-Sou estudante de Sistemas de Informação e gosto de aprender construindo projetos. Tenho explorado desenvolvimento de software, bancos de dados e engenharia de dados, com foco em transformar conceitos em soluções organizadas e bem documentadas.
+### <p align="center">˚₊‧꒰ა Sobre Mim ໒꒱‧₊˚</p>
 
-•
-Desenvolvo projetos acadêmicos e pessoais com Python, Java, SQL e Luau.
+> *Aprendendo na prática: dados, automação e sistemas bem modelados.*
 
-•
-Estudo bancos de dados relacionais, modelagem de requisitos e programação orientada a objetos.
+- **Jornada Acadêmica & Tech:** Cursando bacharelado em **Sistemas de Informação**, construindo uma base sólida em arquitetura de software, bancos de dados relacionais e sistemas orientados a objetos.
+- **Desenvolvimento na Prática:** projetos pessoais e acadêmicos em Python, Java, SQL e Luau, com documentação e modelagem de requisitos.
+- **Dados & Ecossistema Corporativo:** Explorando pipelines de **Engenharia de Dados** (`ETL/ELT`, SQLite/MySQL), automação com Python e fundamentos de **SAP / ABAP**.
+- **Além do Código:** Pintura a óleo e giz pastel, psicologia, filosofia e sessões de estudo.
 
-•
-Tenho interesse em ETL/ELT, automação com Python e fundamentos de SAP/ABAP.
+<br/>
 
-•
-Fora da tecnologia, gosto de pintura a óleo e giz pastel, psicologia, filosofia e sessões de estudo.
+<p align="center">─────────────────────── · ───────────────────────</p>
 
-✦ Tecnologias e ferramentas
+### <p align="center">˚₊‧꒰ა Tech Stack & Ferramentas ໒꒱‧₊˚</p>
 
 <div align="center">
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  <p>
+    <img src="https://img.shields.io/badge/Python-FFB7C5?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Java-E6E6FA?style=for-the-badge&logo=openjdk&logoColor=555555" alt="Java" />
+    <img src="https://img.shields.io/badge/MySQL-FFD1DC?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+    <img src="https://img.shields.io/badge/SQLite-FFB7C5?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+    <img src="https://img.shields.io/badge/Luau-E6E6FA?style=for-the-badge&logo=lua&logoColor=555555" alt="Luau" />
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/HTML5-E6E6FA?style=for-the-badge&logo=html5&logoColor=555555" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-FFD1DC?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+    <img src="https://img.shields.io/badge/JavaScript-FFB7C5?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/Git%20%26%20GitHub-E6E6FA?style=for-the-badge&logo=github&logoColor=555555" alt="Git & GitHub" />
+  </p>
 
 </div>
 
-✦ Projetos em destaque
+<br/>
 
+<p align="center">─────────────────────── · ───────────────────────</p>
 
+### <p align="center">˚₊‧꒰ა Projetos em Destaque ໒꒱‧₊˚</p>
 
-Pipeline de Limpeza de Dados
+<div align="center">
 
-Projeto em Python e Pandas para limpeza e auditoria, classificação de registros e exportação dos dados tratados em CSV.
+| Projeto | Stack | Foco |
+| :--- | :---: | :--- |
+| [**Pipeline de Limpeza de Dados**](https://github.com/Madoard/python-data-cleaning-pipeline) | `Python` `Pandas` | Limpeza, auditoria, classificação de registros e exportação de dados em CSV |
+| [**Nave Encephalon (Jogo Educativo Sci-Fi)**](https://github.com/madoard/roblox-encephalon-neuro-game) | `Luau` `Roblox` | Arquitetura cliente-servidor, neurociência e mecânicas de dopamina *(em desenvolvimento)* |
+| [**Modelagem de Banco de Dados Relacional**](https://github.com/madoard/sql-relational-database-modeling) | `MySQL` | Modelagem conceitual `MER`, schema `DDL/DML` e consultas analíticas `DQL` |
+| [**Cofrinho Digital Multimoedas**](https://github.com/madoard/java-oop-digital-piggy-bank) | `Java` | Programação Orientada a Objetos (`POO`), herança e polimorfismo |
+| [**Controle de Acesso Inteligente**](https://github.com/madoard/uml-smart-access-control-system) | `UML` | Engenharia de requisitos, Diagramas de Casos de Uso e de Classes |
 
+</div>
 
+<br/>
 
-Nave Encephalon — jogo educativo sci-fi
-
-Jogo em Luau/Roblox que explora neurociência e mecânicas relacionadas à dopamina, com arquitetura cliente-servidor. Em desenvolvimento.
-
-
-
-Modelagem de Banco de Dados Relacional
-
-Exercício de modelagem relacional com MER, definição de schema em DDL/DML e consultas analíticas em DQL usando MySQL.
-
-
-
-Cofrinho Digital Multimoedas
-
-Projeto Java para praticar programação orientada a objetos, incluindo herança e polimorfismo.
-
-
-
-Controle de Acesso Inteligente
-
-Projeto de engenharia de requisitos com diagramas UML de casos de uso e de classes.
-
-✦ Em constante evolução
-
-Estou sempre aprendendo e aprimorando meus projetos. Explore meus repositórios para acompanhar essa jornada.
-
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:7C3AED,100:C4B5FD&height=100&section=footer" alt="Onda decorativa roxa" /> </div>
-
+<div align="center">
+  <p>°•. ✦ .•° ────── ꒰ ✦ ꒱ ────── °•. ✦ .•°</p>
+  <p><i>Feito por <b>Eduarda Gonçalves</b></i></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E6E6FA,50:FFB7C5,100:FFD1DC&height=100&section=footer" width="100%" alt="Onda de Rodapé" />
+</div>
