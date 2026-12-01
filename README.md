@@ -6,12 +6,7 @@
   </p>   <p>
     <img src="https://img.shields.io/badge/Gradua%C3%A7%C3%A3o-Sistemas%20de%20Informa%C3%A7%C3%A3o-C4B5FD?style=for-the-badge&logoColor=2E1065" alt="Sistemas de Informação" />
     <img src="https://img.shields.io/badge/Foco-Python%2C%20SQL%20%26%20Dados-7C3AED?style=for-the-badge&logoColor=white" alt="Foco" />
-</div>   
-
-
-
-<p align="center">˚₊‧꒰ა Sobre Mim ໒꒱‧₊˚</p>
-
+</div>    <p align="center">˚₊‧꒰ა Sobre Mim ໒꒱‧₊˚</p>
 
 Aprendendo na prática: dados, automação e sistemas bem modelados.
 
@@ -27,12 +22,7 @@ Dados & Ecossistema Corporativo: Explorando pipelines de Engenharia de Dados (ET
 •
 Além do Código: Pintura a óleo e giz pastel, psicologia, filosofia e sessões de estudo.
 
-
-<p align="center">─────────────────────── · ───────────────────────</p>
-
-<p align="center">˚₊‧꒰ა Tech Stack & Ferramentas ໒꒱‧₊˚</p>
-
-<div align="center">   <p>
+<p align="center">─────────────────────── · ───────────────────────</p> <p align="center">˚₊‧꒰ა Tech Stack & Ferramentas ໒꒱‧₊˚</p> <div align="center">   <p>
 <img src="https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
     <img src="https://img.shields.io/badge/Java-8B5CF6?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
     <img src="https://img.shields.io/badge/MySQL-6D28D9?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
@@ -44,23 +34,43 @@ Além do Código: Pintura a óleo e giz pastel, psicologia, filosofia e sessões
     <img src="https://img.shields.io/badge/JavaScript-8B5CF6?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
     <img src="https://img.shields.io/badge/Git%20%26%20GitHub-A78BFA?style=for-the-badge&logo=github&logoColor=white" alt="Git & GitHub" />
   </p> </div>   
- <p align="center">─────────────────────── · ───────────────────────</p>
+ <p align="center">─────────────────────── · ───────────────────────</p> <p align="center">˚₊‧꒰ა Projetos em Destaque ໒꒱‧₊˚</p> <div align="center">
 
-<p align="center">˚₊‧꒰ა Projetos em Destaque ໒꒱‧₊˚</p>
+Projeto
+Stack
+Foco
 
-<div align="center">
 
-| Projeto | Stack | Foco |
-| :--- | :---: | :--- |
-| [**Pipeline de Limpeza de Dados**](https://github.com/Madoard/python-data-cleaning-pipeline) | `Python` `Pandas` | Limpeza, auditoria, classificação de registros e exportação de dados em CSV |
-| [**Nave Encephalon (Jogo Educativo Sci-Fi)**](https://github.com/madoard/roblox-encephalon-neuro-game) | `Luau` `Roblox` | Arquitetura cliente-servidor, neurociência e mecânicas de dopamina *(em desenvolvimento)* |
-| [**Modelagem de Banco de Dados Relacional**](https://github.com/madoard/sql-relational-database-modeling) | `MySQL` | Modelagem conceitual `MER`, schema `DDL/DML` e consultas analíticas `DQL` |
-| [**Cofrinho Digital Multimoedas**](https://github.com/madoard/java-oop-digital-piggy-bank) | `Java` | Programação Orientada a Objetos (`POO`), herança e polimorfismo |
-| [**Controle de Acesso Inteligente**](https://github.com/madoard/uml-smart-access-control-system) | `UML` | Engenharia de requisitos, Diagramas de Casos de Uso e de Classes |
+Pipeline de Limpeza de Dados
+Python Pandas
+Limpeza, auditoria, classificação de registros e exportação de dados em CSV
+
+
+Nave Encephalon (Jogo Educativo Sci-Fi)
+Luau Roblox
+Arquitetura cliente-servidor, neurociência e mecânicas de dopamina (em desenvolvimento)
+
+
+Modelagem de Banco de Dados Relacional
+MySQL
+Modelagem conceitual MER, schema DDL/DML e consultas analíticas DQL
+
+
+Cofrinho Digital Multimoedas
+Java
+Programação Orientada a Objetos (POO), herança e polimorfismo
+
+
+Controle de Acesso Inteligente
+UML
+Engenharia de requisitos, Diagramas de Casos de Uso e de Classes
+
+
+
 
 </div>
 <div align="center">
-  <img src="https://files.manuscdn.com/search-media/310519663916799817/nHPhAdVMn7nfrjCGwmnH3h/yemzk88EYUnLvhHRRWFLjW.gif" width="180" alt="Gif animado de um gatinho preto segurando uma xícara de café" />
+  <img src="https://files.manuscdn.com/search-media/310519663916799817/nHPhAdVMn7nfrjCGwmnH3h/MX4BXEjuA4LDgXCnKwx3ZL.gif" width="180" alt="GIF em pixel art de um gatinho em uma caneca de café" />
   <p><i>Uma pausa para o café com companhia felina.</i></p>
   <p>°•. ✦ .•° ────── ꒰ ✦ ꒱ ────── °•. ✦ .•°</p>
   <p><i>Feito por <b>Eduarda Gonçalves</b></i></p>
