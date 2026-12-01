@@ -35,25 +35,17 @@ Além do código: pintura a óleo e giz pastel, psicologia, filosofia e sessões
 <p align="center">─────────────────────── · ───────────────────────</p>
 <p align="center">˚₊‧꒰ა Projetos em Destaque ໒꒱‧₊˚</p>
 <div align="center">
-Projeto
-Stack
-Foco
-Pipeline de Limpeza de Dados
-Python Pandas
-Limpeza, auditoria, classificação de registros e exportação de dados em CSV
-Nave Encephalon (Jogo Educativo Sci-Fi)
-Luau Roblox
-Arquitetura cliente-servidor, neurociência e mecânicas de recompensa (em desenvolvimento)
-Modelagem de Banco de Dados Relacional
-MySQL
-Modelagem conceitual MER, schema DDL/DML e consultas analíticas DQL
-Cofrinho Digital Multimoedas
-Java
-Programação orientada a objetos (POO), herança e polimorfismo
-Controle de Acesso Inteligente
-UML
-Engenharia de requisitos, diagramas de casos de uso e de classes
+
+| Projeto | Stack | Foco |
+| :--- | :---: | :--- |
+| [**Pipeline de Limpeza de Dados**](https://github.com/Madoard/python-data-cleaning-pipeline) | `Python` `Pandas` | Limpeza, auditoria, classificação de registros e exportação de dados em CSV |
+| [**Nave Encephalon (Jogo Educativo Sci-Fi)**](https://github.com/madoard/roblox-encephalon-neuro-game) | `Luau` `Roblox` | Arquitetura cliente-servidor, neurociência e mecânicas de dopamina *(em desenvolvimento)* |
+| [**Modelagem de Banco de Dados Relacional**](https://github.com/madoard/sql-relational-database-modeling) | `MySQL` | Modelagem conceitual `MER`, schema `DDL/DML` e consultas analíticas `DQL` |
+| [**Cofrinho Digital Multimoedas**](https://github.com/madoard/java-oop-digital-piggy-bank) | `Java` | Programação Orientada a Objetos (`POO`), herança e polimorfismo |
+| [**Controle de Acesso Inteligente**](https://github.com/madoard/uml-smart-access-control-system) | `UML` | Engenharia de requisitos, Diagramas de Casos de Uso e de Classes |
+
 </div>
+
 <p align="center">─────────────────────── · ───────────────────────</p>
 <p align="center">˚₊‧꒰ა Percurso ໒꒱‧₊˚</p>
 2021 — 2023 · Líder de Jovens (experiência voluntária): liderança e organização de equipe, cronogramas, divisão de tarefas e orçamento de eventos.
@@ -67,7 +59,6 @@ Continuo · Um passo de cada vez: prática com projetos, resolução de problema
 <a href="mailto:dudagss66@gmail.com"><img src="https://img.shields.io/badge/E--mail-dudagss66%40gmail.com-261F35?style=for-the-badge&logo=gmail&logoColor=B79CFF&labelColor=120F18" alt="E-mail" /></a>
 <a href="https://github.com/Madoard"><img src="https://img.shields.io/badge/GitHub-Madoard-261F35?style=for-the-badge&logo=github&logoColor=B79CFF&labelColor=120F18" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/eduarda-gonçalves"><img src="https://img.shields.io/badge/LinkedIn-eduarda--gonçalves-261F35?style=for-the-badge&logo=linkedin&logoColor=B79CFF&labelColor=120F18" alt="LinkedIn" /></a>
-<a href="https://wa.me/5521989090631"><img src="https://img.shields.io/badge/WhatsApp-(21) 98909--0631-B79CFF?style=for-the-badge&logo=whatsapp&logoColor=120F18&labelColor=120F18" alt="WhatsApp" /></a>
 </p>
 <p>
 <a href="https://madoard.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-madoard.github.io-120F18?style=for-the-badge&logo=githubpages&logoColor=B79CFF&labelColor=261F35" alt="Portfólio" /></a>
