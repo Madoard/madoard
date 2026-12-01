@@ -72,7 +72,6 @@ Aprendendo na prática: dados, automação e sistemas bem modelados.
 
 <div align="center">
   <p>
-    <a href="https://github.com/Madoard?tab=followers"><img src="https://img.shields.io/github/followers/Madoard?style=for-the-badge&logo=github&label=Seguidores&color=261F35&labelColor=120F18&logoColor=B79CFF" alt="Seguidores no GitHub" /></a>
     <a href="https://github.com/Madoard?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-Ver%20todos-261F35?style=for-the-badge&logo=github&logoColor=B79CFF&labelColor=120F18" alt="Repositórios no GitHub" /></a>
   </p>
 </div>
