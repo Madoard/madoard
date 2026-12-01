@@ -9,7 +9,7 @@
 </p>
 </div>
 <p align="center">˚₊‧꒰ა Sobre Mim ໒꒱‧₊˚</p>
-> *Aprendendo na prática: dados, automação e sistemas bem modelados.*
+ *Aprendendo na prática: dados, automação e sistemas bem modelados.*
 
 - **Jornada Acadêmica & Tech:** Cursando bacharelado em **Sistemas de Informação**, construindo uma base sólida em arquitetura de software, bancos de dados relacionais e sistemas orientados a objetos.
 - **Desenvolvimento na Prática:** projetos pessoais e acadêmicos em Python, Java, SQL e Luau, com documentação e modelagem de requisitos.
