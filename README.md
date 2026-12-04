@@ -52,8 +52,8 @@
 <p>
 <a href="mailto:dudagss66@gmail.com"><img src="https://img.shields.io/badge/E--mail-dudagss66%40gmail.com-261F35?style=for-the-badge&logo=gmail&logoColor=B79CFF&labelColor=120F18" alt="E-mail" /></a>
 <a href="https://github.com/Madoard"><img src="https://img.shields.io/badge/GitHub-Madoard-261F35?style=for-the-badge&logo=github&logoColor=B79CFF&labelColor=120F18" alt="GitHub" /></a>
-<a <a href="https://www.linkedin.com/in/madoard/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-madoard-261F35?style=for-the-badge&logo=linkedin&logoColor=B79CFF&labelColor=120F18" alt="LinkedIn" />
+<a href="https://www.linkedin.com/in/eduardagonc/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-eduardagonc-261F35?style=for-the-badge&logo=linkedin&logoColor=B79CFF&labelColor=120F18" alt="LinkedIn" />
 </a>
 </p>
 <p>
