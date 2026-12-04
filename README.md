@@ -52,7 +52,9 @@
 <p>
 <a href="mailto:dudagss66@gmail.com"><img src="https://img.shields.io/badge/E--mail-dudagss66%40gmail.com-261F35?style=for-the-badge&logo=gmail&logoColor=B79CFF&labelColor=120F18" alt="E-mail" /></a>
 <a href="https://github.com/Madoard"><img src="https://img.shields.io/badge/GitHub-Madoard-261F35?style=for-the-badge&logo=github&logoColor=B79CFF&labelColor=120F18" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/eduarda-gonçalves"><img src="[https://img.shields.io/badge/LinkedIn-eduarda--gonçalves-261F35?]https://www.linkedin.com/in/madoard/?style=for-the-badge&logo=linkedin&logoColor=B79CFF&labelColor=120F18" alt="LinkedIn" /></a>
+<a <a href="https://www.linkedin.com/in/madoard/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-madoard-261F35?style=for-the-badge&logo=linkedin&logoColor=B79CFF&labelColor=120F18" alt="LinkedIn" />
+</a>
 </p>
 <p>
 <a href="https://madoard.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-madoard.github.io-120F18?style=for-the-badge&logo=githubpages&logoColor=B79CFF&labelColor=261F35" alt="Portfólio" /></a>
